@@ -3,6 +3,9 @@ name: First Workflow
 on:
   push:
   pull_request:
+    - main
+    - dev
+    - qa
   
 
 jobs:
